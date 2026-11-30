@@ -1,4 +1,3 @@
-
 # Project Requirements
 
 ## The Society of Impossible Occasions
@@ -19,14 +18,14 @@
 - [x] Show invitees by event.
 - [x] Show events by participant.
 - [x] Show confirmed attendees.
-- [ ] Provide console navigation.
+- [x] Provide console navigation.
 - [x] Persist application data.
 
 ## 2. Validation and Error Handling
 
 - [x] Validate event time ranges.
 - [x] Require positive capacity.
-- [ ] Handle incorrect user input.
+- [x] Handle incorrect user input.
 - [x] Handle database failures.
 - [x] Apply appropriate exceptions.
 
@@ -77,7 +76,7 @@
 - [x] Test capacity restrictions.
 - [x] Test invitation status changes.
 - [x] Test available places calculation.
-- [ ] Perform manual application testing.
+- [x] Perform manual application testing.
 
 ### Current Testing Results
 
@@ -87,9 +86,31 @@
 - Concurrent invitation acceptance tested.
 - Duplicate invitation prevention verified.
 - Event capacity restrictions verified.
+- All 22 console menu operations manually tested.
+- Individual and organisation participant updates verified.
+- Event creation, updates and deletion verified.
+- Invitation creation, acceptance, decline and deletion verified.
+- Deletion confirmation and cancellation verified.
+- Invalid menu input, email addresses and date formats tested.
+- Searches for nonexistent records tested.
+- Foreign key protection verified.
+- Overbooking protection verified.
+- Confirmed attendance filtering verified.
+- Available places calculation verified.
+- Console exception handling verified.
+- No unfinished console menu placeholders remain.
+- All 17 JUnit tests passed after console implementation.
 - Original database record counts restored after testing.
 
-Full application testing will be performed after the console interface is implemented.
+### Final Sample Database State
+
+- 6 participants.
+- 5 events.
+- 9 invitations.
+
+The console interface is fully implemented and manually tested.
+Further regression testing will be performed after frontend
+development and final code review.
 
 ## 8. Git and GitHub
 
