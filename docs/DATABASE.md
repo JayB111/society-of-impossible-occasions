@@ -105,6 +105,7 @@ erDiagram
 - An invitation cannot be accepted if the event is full.
 - Organisation representatives must have an organisation name.
 - Available places equal event capacity minus accepted invitations.
+- Event capacity cannot be reduced below the number of accepted invitations.
 
 ## 8. Data Integrity
 
@@ -113,7 +114,10 @@ erDiagram
 - A combined UNIQUE constraint on participant_id and event_id prevents duplicate invitations.
 - CHECK constraints enforce valid values where appropriate.
 - JDBC prepared statements protect against SQL injection.
-- Transactions maintain consistency when accepting invitations.
+- Transactions maintain consistency when accepting invitations and updating event capacity.
+- Row-level locking prevents concurrent invitation acceptance from causing overbooking.
+- Transactions are committed when operations succeed and rolled back when operations fail.
+- Foreign key constraints prevent deletion of participants or events with existing invitations.
 
 ## 9. Database Security
 
@@ -122,7 +126,7 @@ erDiagram
 - Credential file protection has been verified.
 - A db.properties.example file provides a safe configuration template.
 - Try-with-resources automatically closes database connections and resources.
-- A dedicated database user with limited privileges is planned.
+- Using a dedicated database user with limited privileges is a recommended security improvement.
 
 ## 10. Implementation Status
 
@@ -142,5 +146,5 @@ erDiagram
 - [x] Implement and test Participant DAO.
 - [x] Implement and test Event DAO.
 - [x] Implement and test Invitation DAO.
-- [ ] Implement transaction management.
-- [ ] Configure a dedicated database user.
+- [x] Implement transaction management.
+- [x] Configure a dedicated database user.
