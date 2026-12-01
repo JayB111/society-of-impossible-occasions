@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership | The Society of Impossible Occasions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body><div style="background:#171515;color:#F3DFD8;text-align:center;padding:10px;font-size:13px;">Website Preview | Fictional sample data | Live functionality available in the Java application</div>
+<!-- Society name and navigation -->
+<header>
+    <div class="brand">
+        <span class="brand-small">The Society of</span>
+        <h1>Impossible Occasions</h1>
+        <span class="brand-small">Established 2026</span>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Occasions</a>
+        <a href="participants.html">Members</a>
+        <a href="invitations.html">Invitations</a>
+    </nav>
+</header>
+<main>
+    <!-- Membership introduction -->
+    <section class="page-introduction">
+        <p class="eyebrow">A society unlike any other</p>
+        <h2>Become One of Us</h2>
+        <p>
+            A questionable past is not a requirement,
+            but it certainly makes for better conversation.
+        </p>
+        <span class="decorative-divider"></span>
+    </section>
+    <!-- Membership registration and editing -->
+    <section class="membership-section">
+        <div class="membership-form">
+            
+            <p class="eyebrow">Your extraordinary journey begins here</p>
+            <h2>Become a Member</h2>
+            <p class="form-introduction">
+                Kindly provide your details below.
+                We promise not to judge your previous decisions.
+            </p>
+            <form onsubmit="return false;" id="registration-form"
+                 
+                  method="post">
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input disabled type="text"
+                           id="name"
+                           name="name"
+                           value=""
+                           maxlength="100"
+                           placeholder="Your distinguished name"
+                           required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input disabled type="email"
+                           id="email"
+                           name="email"
+                           value=""
+                           maxlength="255"
+                           placeholder="Your email address"
+                           required>
+                </div>
+                <div class="form-group">
+                    <label for="participant-type">
+                        Membership Type
+                    </label>
+                    <select disabled id="participant-type"
+                            name="participantType"
+                            required>
+                        <option>Individual</option>
+                        <option>Organisation</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="organisation-name">
+                        Organisation Name
+                    </label>
+                    <input disabled type="text"
+                           id="organisation-name"
+                           name="organisationName"
+                           value=""
+                           maxlength="150"
+                           placeholder="For organisation representatives only">
+                </div>
+                <button disabled type="button" class="button">
+                    Join the Society
+                </button>
+            </form>
+            <!-- Return to registration when editing is cancelled -->
+            <div class="search-navigation">
+                
+            </div>
+        </div>
+    </section>
+    <!-- Registered members -->
+    <section class="members-section">
+        <h2>Our Distinguished Members</h2>
+        <p class="section-subtitle">
+            Exceptional people with exceptionally questionable histories.
+        </p>
+        <!-- Search for a member -->
+        <form onsubmit="return false;" class="search-form"
+             
+              method="get">
+            <label for="member-id">Find a Member by ID</label>
+            <input disabled type="number"
+                   id="member-id"
+                   name="id"
+                   min="1"
+                   placeholder="Membership ID"
+                   required>
+            <button disabled type="button" class="button">
+                Find Member
+            </button>
+        </form>
+        <!-- Navigation for search results -->
+        <div class="search-navigation">
+            
+        </div>
+        <!-- Java will populate the registered members here -->
+        <div id="member-list" class="member-list">
+            <article class="member-card">
+    <p class="member-type">Individual</p>
+    <h3>Anna Rose</h3>
+    <p>Membership ID: 1</p>
+    <p>anna@example.com</p>
+</article>
+<article class="member-card">
+    <p class="member-type">Individual</p>
+    <h3>James Black</h3>
+    <p>Membership ID: 2</p>
+    <p>james@example.com</p>
+</article>
+<article class="member-card">
+    <p class="member-type">Individual</p>
+    <h3>Charlotte Bloom</h3>
+    <p>Membership ID: 3</p>
+    <p>charlotte@example.com</p>
+</article>
+<article class="member-card">
+    <p class="member-type">Organisation</p>
+    <h3>Victoria Thorn</h3>
+    <p>Membership ID: 5</p>
+    <p>victoria@example.com</p>
+    <p>Black Rose Events</p>
+</article>
+        </div>
+    </section>
+    <!-- Closing message -->
+    <section class="invitation-section">
+        <p class="eyebrow">You are in excellent company</p>
+        <h2>Regrets Are Better Shared</h2>
+        <p>
+            After all, nobody should have to celebrate
+            their questionable decisions alone.
+        </p>
+        <a href="events.html" class="button">
+            Discover Our Occasions
+        </a>
+    </section>
+</main>
+<!-- Website footer -->
+<footer>
+    <p>The Society of Impossible Occasions</p>
+    <p class="footer-tagline">
+        Life is short. Make your farewells fabulous.
+    </p>
+    <p>&copy; 2026 The Society of Impossible Occasions</p>
+</footer>
+</body>
+</html>
+
+

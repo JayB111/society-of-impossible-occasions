@@ -1,0 +1,222 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitations | The Society of Impossible Occasions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body><div style="background:#171515;color:#F3DFD8;text-align:center;padding:10px;font-size:13px;">Website Preview | Fictional sample data | Live functionality available in the Java application</div>
+<!-- Society name and navigation -->
+<header>
+    <div class="brand">
+        <span class="brand-small">The Society of</span>
+        <h1>Impossible Occasions</h1>
+        <span class="brand-small">Established 2026</span>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Occasions</a>
+        <a href="participants.html">Members</a>
+        <a href="invitations.html">Invitations</a>
+    </nav>
+</header>
+<main>
+    <!-- Invitation welcome banner -->
+    <section class="invitation-hero">
+        <div class="invitation-hero-content">
+            <p class="eyebrow">Your presence is requested</p>
+            <h2>Consider Yourself Invited</h2>
+            <p>
+                The pleasure of your company is requested
+                for an occasion of absolutely no practical importance.
+            </p>
+        </div>
+    </section>
+    <!-- Create a new invitation -->
+    <section class="membership-section">
+        <div class="membership-form">
+            
+            <p class="eyebrow">Sealed with questionable intentions</p>
+            <h2>Extend an Invitation</h2>
+            <p class="form-introduction">
+                Every extraordinary occasion deserves
+                equally extraordinary company.
+            </p>
+            <form onsubmit="return false;" id="invitation-form" method="post">
+                <div class="form-group">
+                    <label for="participant-id">Distinguished Member</label>
+                    <select disabled id="participant-id" name="participantId" required>
+                        <option value="">Select a member</option>
+                        <option>Anna Rose</option><option>James Black</option><option>Charlotte Bloom</option><option>Victoria Thorn</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="event-id">Extraordinary Occasion</label>
+                    <select disabled id="event-id" name="eventId" required>
+                        <option value="">Select an occasion</option>
+                        <option>A Funeral for Your Bad Decisions</option><option>Funeral for Terrible Haircuts</option><option>Burial of Questionable Romances</option><option>Memorial for Impulse Purchases</option><option>Grand Burial of Common Sense</option>
+                    </select>
+                </div>
+                <button disabled type="button" class="button">
+                    Extend the Invitation
+                </button>
+            </form>
+        </div>
+    </section>
+    <!-- Existing invitations -->
+    <section class="invitations-section">
+        <h2>The Society's Correspondence</h2>
+        <p class="section-subtitle">
+            Every invitation tells a story.
+            Some are simply more regrettable than others.
+        </p>
+        <!-- Search for an invitation -->
+        <form onsubmit="return false;" class="search-form" method="get">
+            <label for="invitation-id">Find an Invitation by ID</label>
+            <input disabled type="number"
+                   id="invitation-id"
+                   name="id"
+                   min="1"
+                   placeholder="Invitation reference"
+                   required>
+            <button disabled type="button" class="button">
+                Find Invitation
+            </button>
+        </form>
+        <!-- Filter invitations by response -->
+        <div class="search-navigation">
+            <a href="invitations.html#invitation-list">All Correspondence</a>
+            <a href="#invitation-list">Awaiting Reply</a>
+            <a href="#invitation-list">Accepted</a>
+            <a href="#invitation-list">Declined</a>
+        </div>
+        <!-- Java will populate existing invitations -->
+        <div class="invitation-grid" id="invitation-list">
+            <article class="invitation-card">
+    <p class="eyebrow">Invitation 001</p>
+    <h3>The Pleasure of Your Company</h3>
+    <h4>A Funeral for Your Bad Decisions</h4>
+    <p>Anna Rose</p>
+    <p>19 December 2026</p>
+    <p>Rose Memorial Hall</p>
+    <p class="status accepted">Accepted</p>
+</article>
+<article class="invitation-card">
+    <p class="eyebrow">Invitation 002</p>
+    <h3>The Pleasure of Your Company</h3>
+    <h4>A Funeral for Your Bad Decisions</h4>
+    <p>James Black</p>
+    <p>19 December 2026</p>
+    <p>Rose Memorial Hall</p>
+    <p class="status pending">Awaiting Reply</p>
+</article>
+<article class="invitation-card">
+    <p class="eyebrow">Invitation 003</p>
+    <h3>The Pleasure of Your Company</h3>
+    <h4>A Funeral for Your Bad Decisions</h4>
+    <p>Charlotte Bloom</p>
+    <p>19 December 2026</p>
+    <p>Rose Memorial Hall</p>
+    <p class="status declined">Declined</p>
+</article>
+        </div>
+    </section>
+    <!-- Attendance and invitation information -->
+    <section class="membership-section">
+        <div class="membership-form">
+            <p class="eyebrow">The pleasure of their company</p>
+            <h2>The Distinguished Guest List</h2>
+            <p class="form-introduction">
+                Discover who has graciously accepted,
+                politely declined or remained mysteriously silent.
+            </p>
+            <form onsubmit="return false;" id="attendance-form" method="get">
+                <div class="form-group">
+                    <label for="attendance-event">Select an Occasion</label>
+                    <select disabled id="attendance-event" name="eventId" required>
+                        <option value="">Choose an occasion</option>
+                        <option>A Funeral for Your Bad Decisions</option><option>Funeral for Terrible Haircuts</option><option>Burial of Questionable Romances</option><option>Memorial for Impulse Purchases</option><option>Grand Burial of Common Sense</option>
+                    </select>
+                </div>
+                <button disabled type="button" class="button">
+                    Reveal the Guest List
+                </button>
+            </form>
+            <div id="attendance-results">
+                <div class="attendance-summary">
+    <h3>A Funeral for Your Bad Decisions</h3>
+    <p>Guest Capacity: 50</p>
+    <p>Invitations Extended: 3</p>
+    <p>Confirmed Guests: 1</p>
+    <p>Places Available: 49</p>
+    <h4>All Invited Guests</h4>
+    <ul>
+        <li>Anna Rose - Accepted</li>
+        <li>James Black - Awaiting Reply</li>
+        <li>Charlotte Bloom - Declined</li>
+    </ul>
+    <h4>Confirmed Attendance</h4>
+    <ul><li>Anna Rose</li></ul>
+</div>
+            </div>
+        </div>
+    </section>
+    <!-- Occasions by member -->
+    <section class="membership-section">
+        <div class="membership-form">
+            <p class="eyebrow">A history of questionable engagements</p>
+            <h2>A Member's Social Calendar</h2>
+            <p class="form-introduction">
+                Discover the extraordinary occasions
+                to which a distinguished member has been invited.
+            </p>
+            <form onsubmit="return false;" id="member-calendar-form" method="get">
+                <div class="form-group">
+                    <label for="calendar-member">Select a Member</label>
+                    <select disabled id="calendar-member" name="participantId" required>
+                        <option value="">Choose a member</option>
+                        <option>Anna Rose</option><option>James Black</option><option>Charlotte Bloom</option><option>Victoria Thorn</option>
+                    </select>
+                </div>
+                <button disabled type="button" class="button">
+                    Reveal Their Engagements
+                </button>
+            </form>
+            <div id="member-calendar-results">
+                <div class="attendance-summary">
+    <h3>The Engagements of Anna Rose</h3>
+    <p>Total Invitations: 1</p>
+    <ul>
+        <li>A Funeral for Your Bad Decisions - 19 December 2026 - Accepted</li>
+    </ul>
+</div>
+            </div>
+        </div>
+    </section>
+    <!-- Closing message -->
+    <section class="invitation-section">
+        <p class="eyebrow">Kindly respond at your earliest convenience</p>
+        <h2>Regrets Are Always Welcome</h2>
+        <p>
+            Whether you accept with pleasure or decline with regret,
+            we shall remain impeccably gracious.
+        </p>
+        <a href="events.html" class="button">
+            Explore Our Occasions
+        </a>
+    </section>
+</main>
+<!-- Website footer -->
+<footer>
+    <p>The Society of Impossible Occasions</p>
+    <p class="footer-tagline">
+        Life is short. Make your farewells fabulous.
+    </p>
+    <p>&copy; 2026 The Society of Impossible Occasions</p>
+</footer>
+</body>
+</html>
+
+
