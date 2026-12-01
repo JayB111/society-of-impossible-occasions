@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Occasions | The Society of Impossible Occasions</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body>
+<!-- Society name and navigation -->
+<header>
+    <div class="brand">
+        <span class="brand-small">The Society of</span>
+        <h1>Impossible Occasions</h1>
+        <span class="brand-small">Established 2026</span>
+    </div>
+    <nav>
+        <a href="/index.html">Home</a>
+        <a href="/events.html">Occasions</a>
+        <a href="/participants.html">Members</a>
+        <a href="/invitations.html">Invitations</a>
+    </nav>
+</header>
+<main>
+    <!-- Occasions page introduction -->
+    <section class="page-introduction">
+        <p class="eyebrow">The art of letting go</p>
+        <h2>Our Extraordinary Occasions</h2>
+        <p>
+            Some memories deserve a moment of silence.
+            Others deserve champagne, flowers and a spectacular farewell.
+        </p>
+        <span class="decorative-divider"></span>
+    </section>
+    <!-- Create and edit occasions -->
+    <section class="membership-section">
+        <div class="membership-form">
+            <!-- EVENT_MESSAGE -->
+            <p class="eyebrow">Every regret deserves an occasion</p>
+            <h2><!-- EVENT_FORM_TITLE --></h2>
+            <p class="form-introduction">
+                Arrange an unforgettable farewell to something
+                that should probably have been forgotten long ago.
+            </p>
+            <form id="event-form" action="<!-- EVENT_FORM_ACTION -->" method="post">
+                <!-- EVENT_ID_FIELD -->
+                <div class="form-group">
+                    <label for="title">Occasion Title</label>
+                    <input type="text"
+                           id="title"
+                           name="title"
+                           value="<!-- EVENT_TITLE -->"
+                           maxlength="150"
+                           placeholder="A suitably extraordinary occasion"
+                           required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description"
+                              name="description"
+                              rows="4"
+                              maxlength="5000"
+                              placeholder="Every questionable decision has a story"><!-- EVENT_DESCRIPTION --></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="start-time">Commencement</label>
+                    <input type="datetime-local"
+                           id="start-time"
+                           name="startTime"
+                           value="<!-- EVENT_START -->"
+                           required>
+                </div>
+                <div class="form-group">
+                    <label for="end-time">Conclusion</label>
+                    <input type="datetime-local"
+                           id="end-time"
+                           name="endTime"
+                           value="<!-- EVENT_END -->"
+                           required>
+                </div>
+                <div class="form-group">
+                    <label for="location">Venue</label>
+                    <input type="text"
+                           id="location"
+                           name="location"
+                           value="<!-- EVENT_LOCATION -->"
+                           maxlength="200"
+                           placeholder="A venue worthy of the occasion"
+                           required>
+                </div>
+                <div class="form-group">
+                    <label for="capacity">Guest Capacity</label>
+                    <input type="number"
+                           id="capacity"
+                           name="capacity"
+                           value="<!-- EVENT_CAPACITY -->"
+                           min="1"
+                           max="2147483647"
+                           placeholder="Number of distinguished guests"
+                           required>
+                </div>
+                <button type="submit" class="button">
+                    <!-- EVENT_FORM_BUTTON -->
+                </button>
+            </form>
+            <div class="search-navigation">
+                <!-- CANCEL_EVENT_EDITING -->
+            </div>
+        </div>
+    </section>
+    <!-- Events catalogue -->
+    <section class="occasions-section">
+        <h2>Our Occasions Catalogue</h2>
+        <p class="section-subtitle">
+            Choose your farewell wisely.
+        </p>
+        <!-- Search for an occasion -->
+        <form class="search-form" action="/events.html#event-list" method="get">
+            <label for="event-id">Find an Occasion by ID</label>
+            <input type="number"
+                   id="event-id"
+                   name="id"
+                   min="1"
+                   placeholder="Occasion ID"
+                   required>
+            <button type="submit" class="button">
+                Find Occasion
+            </button>
+        </form>
+        <div class="search-navigation">
+            <a href="/events.html#event-list">Upcoming Occasions</a>
+            <a href="/events.html?all=true#event-list">All Occasions</a>
+        </div>
+        <!-- Java will populate this section with database events -->
+        <div class="event-grid" id="event-list">
+            <!-- EVENT_CARDS -->
+        </div>
+    </section>
+    <!-- Closing message -->
+    <section class="invitation-section">
+        <p class="eyebrow">Make peace with the past</p>
+        <h2>Leave Your Regrets at the Door</h2>
+        <p>
+            A little elegance makes even the worst
+            decisions worth celebrating.
+        </p>
+        <a href="/invitations.html" class="button">
+            View Your Invitations
+        </a>
+    </section>
+</main>
+<!-- Website footer -->
+<footer>
+    <p>The Society of Impossible Occasions</p>
+    <p class="footer-tagline">
+        Life is short. Make your farewells fabulous.
+    </p>
+    <p>&copy; 2026 The Society of Impossible Occasions</p>
+</footer>
+</body>
+</html>
