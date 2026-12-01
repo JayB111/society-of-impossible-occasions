@@ -1,5 +1,0 @@
-# Copy this file and rename it to db.properties
-# Enter your own MySQL credentials
-
-db.username=your_username
-db.password=your_password
